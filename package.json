@@ -1,0 +1,13 @@
+{
+  "name": "release-agent-studio",
+  "version": "1.0.0",
+  "description": "A rule-based release agent under policy control, with MCP-style tools, human approval and a labelled evaluation. No model, no dependency.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "eval": "node scripts/evaluate.mjs",
+    "demo": "node bin/run-scenario.mjs prompt-injection"
+  }
+}
