@@ -6,7 +6,7 @@ An agent that decides whether an API change can ship, and cannot ship it itself.
 
 It shows how I specify an agent for a production platform: typed tools, a policy the agent cannot override, a human approval before any write, and an evaluation against labels fixed before the run. Rule-based, no language model, no dependency, synthetic data only.
 
-**Live demo:** tab « 04 Release Agent Studio » of my [portfolio](https://dramane-coulibaly-portfolio.lovable.app/?lang=en#agents).
+**Live demo:** tab « 04 Release Agent Studio » of my [portfolio](https://coulibalydportfolio.tech/?lang=en#agents).
 
 ## Try it
 
@@ -86,6 +86,6 @@ A test pins these figures: changing a rule or a tool changes them deliberately, 
 
 ## About
 
-Dramane Coulibaly, Senior Technical Product Owner Data & API, Paris. [Portfolio](https://dramane-coulibaly-portfolio.lovable.app/?lang=en) · [LinkedIn](https://www.linkedin.com/in/dramane-coulibaly-productowner/)
+Dramane Coulibaly, Senior Technical Product Owner Data & API, Paris. [Portfolio](https://coulibalydportfolio.tech/?lang=en) · [LinkedIn](https://www.linkedin.com/in/dramane-coulibaly-productowner/)
 
 Product direction and acceptance by me; code written with an AI coding agent (Claude Code) under that direction, and held to the tests and the evaluation above.
